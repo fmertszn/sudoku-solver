@@ -14,10 +14,10 @@ python3 main.py
 
 ## How it works
 
-*   `clean_cell`: Crops the cell borders (to get rid of grid lines), resizes it (3x), and applies thresholds so Tesseract can actually read it.
-*   `extract_board`: Slices the main image into 81 individual squares and runs the OCR.
-*   `find_empty` & `valid`: Helper functions that check the standard Sudoku rules.
-*   `solve`: The core recursive backtracking algorithm that fills the board.
+*   `clean_cell`: Pre-processes individual cells (cropping and thresholding) for better OCR accuracy.
+*   `extract_board`: Slices the grid into 81 squares and reads the digits.
+*   `find_empty` & `valid`: Enforces standard Sudoku rules.
+*   `solve`: The core backtracking solver.
 
 ## Demo
 
